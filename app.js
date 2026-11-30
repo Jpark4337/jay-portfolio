@@ -211,9 +211,20 @@
       const first = rows.find((r) => !r.hidden);
       rows.forEach((r) => r.classList.toggle("first", r === first));
     };
-    sw.addEventListener("change", () => apply(true));
+    // Link straight to a view: yoursite.com/#marketing
+    const fromHash = () => {
+      const h = location.hash.slice(1);
+      const input = h && sw.querySelector(`input[value="${CSS.escape(h)}"]`);
+      if (input) { input.checked = true; apply(false); document.getElementById("experience").scrollIntoView(); }
+    };
+    sw.addEventListener("change", () => {
+      apply(true);
+      try { history.replaceState(null, "", "#" + $("input:checked", sw).value); } catch (e) {}
+    });
+    window.addEventListener("hashchange", fromHash);
     window.addEventListener("resize", () => apply(false));
     apply(false);
+    fromHash();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => apply(false));
   }
 

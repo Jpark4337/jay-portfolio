@@ -16,6 +16,7 @@ Everything on the page lives in **`content.js`**. Change a sentence, add a job, 
 | Add photos                 | Put files in `images/gallery/`, then set `src: "my-photo.jpg"`.           |
 | Make a photo bigger        | Set `size: "tall"` or `size: "wide"`.                                     |
 | Add a resume button        | Put `resume.pdf` in this folder and set the Resume button `href: "/resume.pdf"`. |
+| Link to one view           | Add `#science`, `#marketing` or `#community` to the site URL.          |
 | Hide a section             | Empty its list (`experience: []`).                                        |
 
 ## Change the look
