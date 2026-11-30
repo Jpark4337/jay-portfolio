@@ -354,7 +354,12 @@ img { display: block; max-width: 100%; }
 @media (max-width: 900px) {
   .shell { display: block; }
   .side { position: static; height: auto; padding: 48px 0 0; }
-  .nav { display: none; }
+  .nav { margin-top: 28px; overflow-x: auto; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav ol { display: flex; gap: 20px; }
+  .nav a { padding: 4px 0; gap: 6px; white-space: nowrap; }
+  .nav .line { display: none; }
+  .nav .num { width: auto; }
   .side-bottom { margin-top: 24px; }
   .social { flex-wrap: wrap; }
   .content { padding-top: 40px; }
@@ -393,7 +398,7 @@ img { display: block; max-width: 100%; }
 .toolkit dd { margin: 0; }
 .toolkit .tags li { background: transparent; border: 1px solid var(--rule); color: var(--ink-2); }
 
-@media (max-width: 900px) { .now { margin-top: 28px; } }
+@media (max-width: 900px) { .now { display: none; } }
 @media (max-width: 600px) { .toolkit dl > div { grid-template-columns: 1fr; gap: 6px; } }
 @media (max-height: 760px) and (min-width: 901px) { .now { display: none; } }
 
