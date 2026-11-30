@@ -32,9 +32,14 @@ python3 -m http.server 4173
 
 (Or in VS Code, the "Live Server" extension works too.)
 
-## Deploy
+## Deploy (free, on Vercel)
 
-Hosted on Vercel from this GitHub repo. Every push to `main` redeploys automatically.
+1. Push this folder to a GitHub repo.
+2. Go to https://vercel.com/new and sign in with GitHub.
+3. Import the repo. Framework preset: **Other**. Leave build command and output directory empty.
+4. Click **Deploy**. You get a `*.vercel.app` link in about 30 seconds.
+
+After that, every push to `main` redeploys automatically.
 
 ## Files
 
