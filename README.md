@@ -1,0 +1,43 @@
+# Jay Park — portfolio
+
+A small, dependency-free static site. No build step: open `index.html` or deploy the folder as is.
+
+## Edit the content
+
+Everything on the page lives in **`content.js`**. Change a sentence, add a job, reorder projects, then save and refresh.
+
+| I want to…                 | Do this in `content.js`                                                   |
+| -------------------------- | ------------------------------------------------------------------------- |
+| Change the big headline    | Edit `headline`. Wrap the green part in `<em>…</em>`.                     |
+| Add a job                  | Copy one block in `experience` and edit it. Newest first.                 |
+| Add research               | Same, in `research`. `question` is the green italic line.                 |
+| Add a project              | Same, in `projects`. `featured: true` makes it the big full-width card.   |
+| Add photos                 | Put files in `images/gallery/`, then set `src: "my-photo.jpg"`.           |
+| Make a photo bigger        | Set `size: "tall"` or `size: "wide"`.                                     |
+| Add a resume button        | Put `resume.pdf` in this folder and set the Resume button `href: "/resume.pdf"`. |
+| Hide a section             | Empty its list (`experience: []`).                                        |
+
+## Change the look
+
+Colors and fonts are tokens at the top of **`styles.css`** (`:root` for light, `[data-theme="dark"]` for dark).
+The site opens in light mode; the moon button switches to dark and remembers the choice.
+
+## Run locally
+
+```bash
+python3 -m http.server 4173
+# open http://localhost:4173
+```
+
+(Or in VS Code, the "Live Server" extension works too.)
+
+## Deploy
+
+Hosted on Vercel from this GitHub repo. Every push to `main` redeploys automatically.
+
+## Files
+
+- `content.js` — all text, links and photos
+- `styles.css` — theme tokens, layout, typography
+- `app.js` — renders the page from `content.js` (rarely needs edits)
+- `index.html` — page shell and font loading

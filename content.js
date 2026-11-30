@@ -1,0 +1,187 @@
+/*
+ * ─────────────────────────────────────────────────────────────
+ *  content.js — EVERYTHING on the site lives here.
+ *  Edit text, add a job, swap a photo: change this file, save,
+ *  refresh. You never need to touch index.html or app.js.
+ *
+ *  Tips
+ *  • Text fields accept a little inline HTML (<em>, <a>, <strong>).
+ *  • To hide a section, delete its block or set `hidden: true`.
+ *  • Photos go in /images/gallery/. Put the file name in `src`.
+ *    Leave `src: ""` to show a placeholder tile instead.
+ * ─────────────────────────────────────────────────────────────
+ */
+
+window.SITE = {
+  // ── Basics ─────────────────────────────────────────────────
+  name: "Jay Park",
+  role: "Biochemistry student & researcher",
+  blurb: "Honours Biochemistry at UBC, graduating 2027.",
+  location: "Vancouver, BC",
+  email: "jihoonpark4337@gmail.com",
+
+  // Big line at the top of the page. Wrap the highlighted part in <em>.
+  headline: "I study what happens when proteins go wrong, and <em>how to turn that into medicine</em>.",
+
+  links: [
+    { label: "GitHub", href: "https://github.com/Jpark4337" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/jihoonjaypark/" },
+    { label: "Email", href: "mailto:jihoonpark4337@gmail.com" },
+  ],
+
+  // Buttons under the nav. Drop a resume.pdf in the project root and
+  // set `href: "/resume.pdf"`. Leave href empty to hide the button.
+  buttons: [
+    { label: "Resume", href: "" },
+  ],
+
+  // ── About ──────────────────────────────────────────────────
+  about: [
+    "I'm a fourth-year Honours Biochemistry student at UBC, working where biochemistry, pharmaceutical science and data meet.",
+    "So far that's meant chasing misfolded prions in elk at the University of Calgary, testing p53 stabilizers against lymphoma, formulating drug-delivery gels and lipid nanoparticles, and helping build <a href=\"#projects\">K2</a>, a climbing app with real users.",
+  ],
+
+  // ── Off the clock (photo gallery) ─────────────────────────
+  offTheClock: {
+    intro: "When I'm not in the lab I'm usually on a bouldering wall, or out somewhere with a camera.",
+    // size: "wide" | "tall" | "" (normal). Mix them for a collage feel.
+    photos: [
+      { src: "", caption: "Bouldering", size: "tall" },
+      { src: "", caption: "At the bench", size: "" },
+      { src: "", caption: "Calgary, co-op term", size: "" },
+      { src: "", caption: "Swift Current fieldwork", size: "wide" },
+      { src: "", caption: "MURC 2026 poster", size: "" },
+      { src: "", caption: "Friends", size: "" },
+      { src: "", caption: "Camping", size: "" },
+    ],
+    note: "Swap these for your own photos in content.js.",
+  },
+
+  // ── Experience ─────────────────────────────────────────────
+  experience: [
+    {
+      when: "2026 – now",
+      title: "Growth Team",
+      org: "Intern Insider",
+      detail: "Part-time · Hybrid",
+      text: "Reaching out to creators and running Intern Insider's user-generated-content marketing project.",
+      tags: ["Creator outreach", "UGC marketing"],
+    },
+    {
+      when: "2026",
+      title: "Cosmetic Science Research & Data Science Intern",
+      org: "Think Dirty",
+      detail: "Part-time · Remote",
+      text: "Analyzed cosmetic product and ingredient data to improve taxonomy alignment and categorization, making products easier to search and discover.",
+      tags: ["Python", "SQLite", "Data analysis"],
+    },
+    {
+      when: "2022 – 23",
+      title: "Teaching Assistant",
+      org: "UBC Okanagan",
+      detail: "Part-time · Kelowna",
+      text: "Answered student questions and kept tutorials engaging and supportive.",
+      tags: ["Teaching"],
+    },
+    {
+      when: "2021 – 22",
+      title: "International Student Orientation Leader",
+      org: "Community Development Council Durham",
+      detail: "Oshawa, ON",
+      text: "Guided international students through their cultural and social transition to Canada in the NOW Program.",
+      tags: ["Leadership", "Community"],
+    },
+  ],
+
+  // ── Research ───────────────────────────────────────────────
+  research: [
+    {
+      when: "2026 – now",
+      question: "Formulation & drug delivery",
+      title: "Undergraduate Research Assistant",
+      org: "UBC Faculty of Pharmaceutical Sciences",
+      text: "Back in the pharmaceutical sciences labs for my final year, continuing formulation and delivery work.",
+      tags: ["Formulation"],
+    },
+    {
+      when: "2026 – now",
+      question: "What does the literature say about ecosystem models?",
+      title: "Literature Database Research Assistant",
+      org: "UBC Institute for the Oceans and Fisheries",
+      text: "Running systematic searches for publications that apply or review the Ecopath with Ecosim (EwE) ecosystem-modelling framework.",
+      tags: ["Systematic review", "Google Scholar"],
+    },
+    {
+      when: "2026",
+      question: "Can we detect prion disease well enough to test a vaccine?",
+      title: "Undergraduate Researcher, Gilch Prion Lab",
+      org: "University of Calgary · Co-op",
+      text: "Characterized and detected chronic wasting prions from elk to evaluate vaccine efficacy.",
+      tags: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE"],
+    },
+    {
+      when: "2025 – 26",
+      question: "Can restoring p53 slow an aggressive lymphoma?",
+      title: "URO / REX Mentee Researcher",
+      org: "UBC Undergraduate Research Opportunities",
+      text: "Studied how pharmacological p53 stabilizers (MDM2 inhibition) reduce proliferation in MCD-subtype diffuse large B-cell lymphoma. Presented the poster at MURC 2026.",
+      tags: ["Literature review", "Poster · MURC 2026"],
+    },
+    {
+      when: "2025",
+      question: "How do fertilizer and climate shape yield and emissions?",
+      title: "Research Assistant",
+      org: "Agriculture and Agri-Food Canada · Co-op",
+      text: "Collected soil and greenhouse-gas samples in Swift Current, SK to evaluate fertilizer efficiency, and ran a systematic literature analysis on soil, climate and agriculture.",
+      tags: ["Soil sampling", "GHG sampling"],
+    },
+    {
+      when: "2025",
+      question: "Better ways to carry a drug where it needs to go",
+      title: "Undergraduate Research Assistant, Li Lab",
+      org: "UBC Faculty of Pharmaceutical Sciences",
+      text: "Formulated thermo-sensitive gels and microbeads for cell-therapy and oral delivery, plus lipid nanoparticles for cancer therapy. Characterized them by NanoDrop, NMR, UPLC and mass spectrometry.",
+      tags: ["LNPs", "NMR", "UPLC", "Mass spec"],
+    },
+  ],
+
+  // ── Projects ───────────────────────────────────────────────
+  projects: [
+    {
+      name: "K2 Bouldering",
+      role: "Builder",
+      href: "https://github.com/maplesyrup-0606/K2",
+      text: "A climbing log for boulderers: track sessions, sends and projects, see your progress, and plan sessions with friends. I handle project management, marketing and launch communications. Launched August 2026.",
+      tags: ["Product", "Marketing", "PWA"],
+      featured: true,
+    },
+    {
+      name: "Cosmetic Ingredient Ranker",
+      role: "Solo project",
+      href: "https://github.com/Jpark4337/Think_Dirty_Cosmetic_Ingredeint_Ranker",
+      text: "Enter a cosmetic product and get an ingredient overview, plain-language explanations and a safety rating built from PubChem toxicity data.",
+      tags: ["Python", "SQLite", "Streamlit"],
+    },
+    {
+      name: "Exercise-Induced Angina Classifier",
+      role: "DSCI 100 group project",
+      href: "https://github.com/Jpark4337/dsci-100-group-project",
+      text: "A k-nearest-neighbours model that predicts exercise-induced angina from standardized age and maximum heart rate.",
+      tags: ["R", "Jupyter", "Classification"],
+    },
+  ],
+
+  // ── Education ──────────────────────────────────────────────
+  education: [
+    { when: "2023 – 27", title: "B.Sc. Honours Biochemistry", org: "University of British Columbia, Vancouver" },
+    { when: "2022 – 23", title: "Honours Biochemistry (first year)", org: "University of British Columbia, Okanagan" },
+  ],
+
+  // ── Contact (bottom of page) ──────────────────────────────
+  contact: {
+    heading: "Say hello.",
+    text: "Open to research positions, collaborations, or just a chat about science and climbing.",
+  },
+
+  footer: "Set in Instrument Serif, EB Garamond and IBM Plex Mono.",
+};
