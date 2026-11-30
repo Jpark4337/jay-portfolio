@@ -68,7 +68,7 @@ window.SITE = {
       { src: "", caption: "Friends", size: "" },
       { src: "", caption: "Camping", size: "" },
     ],
-    note: "Swap these for your own photos in content.js.",
+    note: "", // optional caption under the photos
   },
 
   // ── Experience ─────────────────────────────────────────────
