@@ -197,11 +197,4 @@
   lb.addEventListener("click", (e) => e.target.tagName !== "IMG" && close());
   document.addEventListener("keydown", (e) => e.key === "Escape" && close());
 
-  /* ── Gentle reveal on scroll ─────────────────────────── */
-  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const io = new IntersectionObserver((entries) => entries.forEach((en) => {
-      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-    }), { rootMargin: "0px 0px -8% 0px" });
-    document.querySelectorAll(".section, .hero").forEach((el) => { el.classList.add("reveal"); io.observe(el); });
-  }
 })();
