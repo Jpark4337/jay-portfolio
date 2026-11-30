@@ -23,6 +23,13 @@ window.SITE = {
   // Big line at the top of the page. Wrap the highlighted part in <em>.
   headline: "I study what happens when proteins go wrong, and <em>how to turn that into medicine</em>.",
 
+  // Small "Now" list in the sidebar. Keep it to 2–4 lines.
+  now: [
+    "Research assistant, UBC Pharmaceutical Sciences",
+    "Literature research, UBC Oceans & Fisheries",
+    "Building K2 Bouldering",
+  ],
+
   links: [
     { label: "GitHub", href: "https://github.com/Jpark4337" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/jihoonjaypark/" },
@@ -39,6 +46,13 @@ window.SITE = {
   about: [
     "I'm a fourth-year Honours Biochemistry student at UBC, working where biochemistry, pharmaceutical science and data meet.",
     "So far that's meant chasing misfolded prions in elk at the University of Calgary, testing p53 stabilizers against lymphoma, formulating drug-delivery gels and lipid nanoparticles, and helping build <a href=\"#projects\">K2</a>, a climbing app with real users.",
+  ],
+
+  // Shown under About as small grouped chips.
+  toolkit: [
+    { group: "Wet lab", items: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE", "Hydrogel & LNP formulation", "Soil & GHG sampling"] },
+    { group: "Analytical", items: ["NMR", "UPLC", "Mass spectrometry", "NanoDrop"] },
+    { group: "Data", items: ["Python", "R", "SQLite", "Jupyter", "Streamlit"] },
   ],
 
   // ── Off the clock (photo gallery) ─────────────────────────

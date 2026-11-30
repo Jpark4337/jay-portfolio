@@ -37,6 +37,11 @@
           </a></li>`).join("")}
       </ol>
     </nav>
+    ${S.now && S.now.length ? `
+    <div class="now">
+      <p class="now-label"><span class="dot" aria-hidden="true"></span>Now</p>
+      <ul>${S.now.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>
+    </div>` : ""}
     <div class="side-bottom">
       <div class="buttons">
         ${(S.buttons || []).filter((b) => b.href).map((b) => `<a class="pill" href="${esc(b.href)}"${ext(b.href)}>${esc(b.label)} <span aria-hidden="true">↗</span></a>`).join("")}
@@ -68,6 +73,13 @@
             </figure>`).join("")}
         </div>
         ${otc.note ? `<p class="note">${otc.note}</p>` : ""}
+      </div>`
+    : "";
+
+  const toolkit = S.toolkit && S.toolkit.length
+    ? `<div class="toolkit">
+        <h3 class="sub">Toolkit</h3>
+        <dl>${S.toolkit.map((g) => `<div><dt>${esc(g.group)}</dt><dd>${tags(g.items)}</dd></div>`).join("")}</dl>
       </div>`
     : "";
 
@@ -118,7 +130,7 @@
 
   $("#main").innerHTML = `
     <header class="hero" id="top"><h1>${S.headline}</h1></header>
-    ${sections.some((s) => s.id === "about") ? sec("about", "About", `${S.about.map((p) => `<p>${p}</p>`).join("")}${gallery}`) : ""}
+    ${sections.some((s) => s.id === "about") ? sec("about", "About", `${S.about.map((p) => `<p>${p}</p>`).join("")}${toolkit}${gallery}`) : ""}
     ${sections.some((s) => s.id === "experience") ? sec("experience", "Experience", timeline(S.experience, "experience")) : ""}
     ${sections.some((s) => s.id === "research") ? sec("research", "Research", timeline(S.research, "research")) : ""}
     ${sections.some((s) => s.id === "projects") ? sec("projects", "Projects", projects) : ""}

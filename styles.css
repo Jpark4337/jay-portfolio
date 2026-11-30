@@ -376,3 +376,26 @@ img { display: block; max-width: 100%; }
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+
+/* ── Now (sidebar) ────────────────────────────────────── */
+.now { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--rule); max-width: 280px; }
+.now-label {
+  display: flex; align-items: center; gap: 8px;
+  font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 8px;
+}
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 var(--accent); animation: pulse 2.4s ease-out infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 7px transparent; } }
+.now ul { list-style: none; margin: 0; padding: 0; font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+.now li { padding: 2px 0; }
+
+/* ── Toolkit ──────────────────────────────────────────── */
+.toolkit dl { margin: 0; display: grid; gap: 10px; }
+.toolkit dl > div { display: grid; grid-template-columns: 112px 1fr; gap: 24px; align-items: baseline; }
+.toolkit dt { font-family: var(--f-mono); font-size: 11.5px; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.toolkit dd { margin: 0; }
+.toolkit .tags li { background: transparent; border: 1px solid var(--rule); color: var(--ink-2); }
+
+@media (max-width: 900px) { .now { margin-top: 28px; } }
+@media (max-width: 600px) { .toolkit dl > div { grid-template-columns: 1fr; gap: 6px; } }
+@media (max-height: 760px) and (min-width: 901px) { .now { display: none; } }
