@@ -72,44 +72,19 @@ window.SITE = {
   },
 
   // ── Experience ─────────────────────────────────────────────
-  experience: [
-    {
-      when: "2026 – now",
-      title: "Growth Team",
-      org: "Intern Insider",
-      detail: "Part-time · Hybrid",
-      text: "Reaching out to creators and running Intern Insider's user-generated-content marketing project.",
-      tags: ["Creator outreach", "UGC marketing"],
-    },
-    {
-      when: "2026",
-      title: "Cosmetic Science Research & Data Science Intern",
-      org: "Think Dirty",
-      detail: "Part-time · Remote",
-      text: "Analyzed cosmetic product and ingredient data to improve taxonomy alignment and categorization, making products easier to search and discover.",
-      tags: ["Python", "SQLite", "Data analysis"],
-    },
-    {
-      when: "2022 – 23",
-      title: "Teaching Assistant",
-      org: "UBC Okanagan",
-      detail: "Part-time · Kelowna",
-      text: "Answered student questions and kept tutorials engaging and supportive.",
-      tags: ["Teaching"],
-    },
-    {
-      when: "2021 – 22",
-      title: "International Student Orientation Leader",
-      org: "Community Development Council Durham",
-      detail: "Oshawa, ON",
-      text: "Guided international students through their cultural and social transition to Canada in the NOW Program.",
-      tags: ["Leadership", "Community"],
-    },
+  // The three switches above the list. `id` must match each job's `field`.
+  // `default: true` picks which one is selected when the page opens.
+  experienceFields: [
+    { id: "science", label: "Science", note: "Labs, fieldwork & research", default: true },
+    { id: "marketing", label: "Marketing", note: "Growth, product & outreach" },
+    { id: "community", label: "Community", note: "Teaching & leadership" },
   ],
 
-  // ── Research ───────────────────────────────────────────────
-  research: [
+  // Every job, newest first. `field` decides which switch shows it.
+  // Science jobs can have a `question`: the green italic line on top.
+  experience: [
     {
+      field: "science",
       when: "2026 – now",
       question: "Formulation & drug delivery",
       title: "Undergraduate Research Assistant",
@@ -118,6 +93,7 @@ window.SITE = {
       tags: ["Formulation"],
     },
     {
+      field: "science",
       when: "2026 – now",
       question: "What does the literature say about ecosystem models?",
       title: "Literature Database Research Assistant",
@@ -126,14 +102,27 @@ window.SITE = {
       tags: ["Systematic review", "Google Scholar"],
     },
     {
+      field: "science",
       when: "2026",
       question: "Can we detect prion disease well enough to test a vaccine?",
       title: "Undergraduate Researcher, Gilch Prion Lab",
-      org: "University of Calgary · Co-op",
+      org: "University of Calgary",
+      detail: "Co-op",
       text: "Characterized and detected chronic wasting prions from elk to evaluate vaccine efficacy.",
       tags: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE"],
     },
     {
+      field: "science",
+      when: "2026",
+      question: "Which ingredients are actually in that product?",
+      title: "Cosmetic Science Research & Data Science Intern",
+      org: "Think Dirty",
+      detail: "Part-time · Remote",
+      text: "Analyzed cosmetic product and ingredient data to improve taxonomy alignment and categorization, making products easier to search and discover.",
+      tags: ["Python", "SQLite", "Data analysis"],
+    },
+    {
+      field: "science",
       when: "2025 – 26",
       question: "Can restoring p53 slow an aggressive lymphoma?",
       title: "URO / REX Mentee Researcher",
@@ -142,20 +131,59 @@ window.SITE = {
       tags: ["Literature review", "Poster · MURC 2026"],
     },
     {
+      field: "science",
       when: "2025",
       question: "How do fertilizer and climate shape yield and emissions?",
       title: "Research Assistant",
-      org: "Agriculture and Agri-Food Canada · Co-op",
-      text: "Collected soil and greenhouse-gas samples in Swift Current, SK to evaluate fertilizer efficiency, and ran a systematic literature analysis on soil, climate and agriculture.",
+      org: "Agriculture and Agri-Food Canada",
+      detail: "Co-op · Swift Current, SK",
+      text: "Collected soil and greenhouse-gas samples to evaluate fertilizer efficiency, and ran a systematic literature analysis on soil, climate and agriculture.",
       tags: ["Soil sampling", "GHG sampling"],
     },
     {
+      field: "science",
       when: "2025",
       question: "Better ways to carry a drug where it needs to go",
       title: "Undergraduate Research Assistant, Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
       text: "Formulated thermo-sensitive gels and microbeads for cell-therapy and oral delivery, plus lipid nanoparticles for cancer therapy. Characterized them by NanoDrop, NMR, UPLC and mass spectrometry.",
       tags: ["LNPs", "NMR", "UPLC", "Mass spec"],
+    },
+    {
+      field: "marketing",
+      when: "2026 – now",
+      title: "Growth Team",
+      org: "Intern Insider",
+      detail: "Part-time · Hybrid",
+      text: "Reaching out to creators and running Intern Insider's user-generated-content marketing project.",
+      tags: ["Creator outreach", "UGC marketing"],
+    },
+    {
+      field: "marketing",
+      when: "2026 – now",
+      title: "Builder",
+      org: "K2 Bouldering",
+      detail: "Vancouver",
+      text: "Project management, marketing and communications for K2, from beta sign-ups through the August 2026 launch.",
+      tags: ["Project management", "Launch comms"],
+    },
+    {
+      field: "community",
+      when: "2022 – 23",
+      title: "Teaching Assistant",
+      org: "UBC Okanagan",
+      detail: "Part-time · Kelowna",
+      text: "Answered student questions and kept tutorials engaging and supportive.",
+      tags: ["Teaching"],
+    },
+    {
+      field: "community",
+      when: "2021 – 22",
+      title: "International Student Orientation Leader",
+      org: "Community Development Council Durham",
+      detail: "Oshawa, ON",
+      text: "Guided international students through their cultural and social transition to Canada in the NOW Program.",
+      tags: ["Leadership", "Community"],
     },
   ],
 

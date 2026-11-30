@@ -86,10 +86,10 @@
   const timeline = (items, kind) => `
     <ol class="timeline">
       ${items.map((x) => `
-        <li class="row">
+        <li class="row"${x.field ? ` data-field="${esc(x.field)}"` : ""}>
           <div class="when">${esc(x.when)}</div>
           <div class="what">
-            ${kind === "research" && x.question ? `<p class="question">${esc(x.question)}</p>` : ""}
+            ${x.question ? `<p class="question">${esc(x.question)}</p>` : ""}
             <h3>${esc(x.title)}</h3>
             <p class="org">${esc(x.org)}${x.detail ? ` <span class="detail">· ${esc(x.detail)}</span>` : ""}</p>
             ${x.text ? `<p class="text">${x.text}</p>` : ""}
@@ -97,6 +97,27 @@
           </div>
         </li>`).join("")}
     </ol>`;
+
+  const fields = (S.experienceFields || []).filter((f) => (S.experience || []).some((x) => x.field === f.id));
+  const startField = (fields.find((f) => f.default) || fields[0] || {}).id;
+  const fieldSwitch = fields.length > 1
+    ? `<div class="switch-wrap">
+        <div class="switch" role="radiogroup" aria-label="Filter experience">
+          <span class="switch-thumb" aria-hidden="true"></span>
+          ${fields.map((f) => {
+            const n = S.experience.filter((x) => x.field === f.id).length;
+            return `<label class="switch-opt">
+              <input type="radio" name="field" id="field-${esc(f.id)}" value="${esc(f.id)}" ${f.id === startField ? "checked" : ""} />
+              <span class="switch-dot" aria-hidden="true"></span>
+              <span class="switch-label">${esc(f.label)}</span>
+              <sup class="switch-count">${String(n).padStart(2, "0")}</sup>
+            </label>`;
+          }).join("")}
+        </div>
+        <p class="switch-note" aria-live="polite"></p>
+      </div>`
+    : "";
+  const experienceBody = fieldSwitch + timeline(S.experience || [], "experience");
 
   const projects = `
     <div class="projects">
@@ -131,7 +152,7 @@
   $("#main").innerHTML = `
     <header class="hero" id="top"><h1>${S.headline}</h1></header>
     ${sections.some((s) => s.id === "about") ? sec("about", "About", `${S.about.map((p) => `<p>${p}</p>`).join("")}${toolkit}${gallery}`) : ""}
-    ${sections.some((s) => s.id === "experience") ? sec("experience", "Experience", timeline(S.experience, "experience")) : ""}
+    ${sections.some((s) => s.id === "experience") ? sec("experience", "Experience", experienceBody) : ""}
     ${sections.some((s) => s.id === "research") ? sec("research", "Research", timeline(S.research, "research")) : ""}
     ${sections.some((s) => s.id === "projects") ? sec("projects", "Projects", projects) : ""}
     ${sections.some((s) => s.id === "education") ? sec("education", "Education", education) : ""}
@@ -166,6 +187,35 @@
   };
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+
+  /* ── Experience switch ───────────────────────────────── */
+  const sw = $(".switch");
+  if (sw) {
+    const thumb = $(".switch-thumb", sw);
+    const note = $(".switch-note");
+    const rows = [...document.querySelectorAll("#experience .row[data-field]")];
+    const apply = (animate) => {
+      const input = $("input:checked", sw);
+      const id = input.value;
+      const opt = input.closest(".switch-opt");
+      thumb.style.width = opt.offsetWidth + "px";
+      thumb.style.transform = `translateX(${opt.offsetLeft}px)`;
+      sw.querySelectorAll(".switch-opt").forEach((o) => o.classList.toggle("on", o === opt));
+      const f = fields.find((x) => x.id === id);
+      note.textContent = f && f.note ? f.note : "";
+      rows.forEach((r) => {
+        const show = r.dataset.field === id;
+        r.hidden = !show;
+        if (show && animate) { r.classList.remove("swap"); void r.offsetWidth; r.classList.add("swap"); }
+      });
+      const first = rows.find((r) => !r.hidden);
+      rows.forEach((r) => r.classList.toggle("first", r === first));
+    };
+    sw.addEventListener("change", () => apply(true));
+    window.addEventListener("resize", () => apply(false));
+    apply(false);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => apply(false));
+  }
 
   /* ── Copy email ──────────────────────────────────────── */
   const copyBtn = $(".copy");

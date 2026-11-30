@@ -9,8 +9,9 @@ Everything on the page lives in **`content.js`**. Change a sentence, add a job, 
 | I want to…                 | Do this in `content.js`                                                   |
 | -------------------------- | ------------------------------------------------------------------------- |
 | Change the big headline    | Edit `headline`. Wrap the green part in `<em>…</em>`.                     |
-| Add a job                  | Copy one block in `experience` and edit it. Newest first.                 |
-| Add research               | Same, in `research`. `question` is the green italic line.                 |
+| Add a job                  | Copy one block in `experience`, set `field` to `science`, `marketing` or `community`. |
+| Rename the three switches  | Edit `experienceFields` (label, note, which one is `default`).            |
+| Green italic line on a job | Add `question: "…"` to that job.                                          |
 | Add a project              | Same, in `projects`. `featured: true` makes it the big full-width card.   |
 | Add photos                 | Put files in `images/gallery/`, then set `src: "my-photo.jpg"`.           |
 | Make a photo bigger        | Set `size: "tall"` or `size: "wide"`.                                     |
