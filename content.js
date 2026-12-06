@@ -65,7 +65,7 @@ window.SITE = {
       { src: "hiking.jpg", caption: "Hiking", size: "tall" },
       { src: "murc-poster.jpg", caption: "MURC 2026 poster", size: "wide" },
       { src: "", caption: "At the bench", size: "" },
-      { src: "", caption: "Calgary, co-op term", size: "" },
+      { src: "calgary-coop.jpg", caption: "Calgary, co-op term", size: "" },
       { src: "", caption: "Friends", size: "" },
     ],
     note: "", // optional caption under the photos
