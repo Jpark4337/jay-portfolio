@@ -160,11 +160,11 @@ window.SITE = {
     {
       field: "marketing",
       when: "2026 – now",
-      title: "Builder",
+      title: "Management & Marketing",
       org: "K2 Bouldering",
       detail: "Vancouver",
-      text: "Project management, marketing and communications for K2, from beta sign-ups through the August 2026 launch.",
-      tags: ["Project management", "Launch comms"],
+      text: "Project management, marketing and communications for K2, from beta sign-ups through the August 2026 launch. Grew it from a few friends to 100+ climbers and set up a collaboration with UBC's BirdCoop gym.",
+      tags: ["Project management", "Launch comms", "Gym partnerships"],
     },
     {
       field: "community",
@@ -195,9 +195,9 @@ window.SITE = {
     {
       slug: "k2",
       name: "K2 Bouldering",
-      role: "Builder",
-      text: "A climbing log for boulderers: track sessions, sends and projects, see your progress, and plan sessions with friends. I handle project management, marketing and launch communications. Launched August 2026.",
-      tags: ["Product", "Marketing", "PWA"],
+      role: "Management & Marketing",
+      text: "A climbing log for boulderers: track sessions, sends and projects, see your progress, and plan sessions with friends. I lead management and marketing, and grew K2 from a few friends to 100+ climbers. Launched August 2026.",
+      tags: ["Management", "Marketing", "Partnerships"],
       featured: true,
       links: [
         { label: "k2bouldering.com", href: "https://k2bouldering.com" },
@@ -206,7 +206,12 @@ window.SITE = {
       shots: [],
       why: [],
       about: [],
-      highlights: [],
+      highlights: [
+        "Grew K2 from a small group of friends to 100+ climbers.",
+        "Set up a collaboration with UBC's BirdCoop climbing gym.",
+        "Actively building partnerships with other climbing gyms.",
+        "Lead project management, marketing and launch communications. Launched August 2026.",
+      ],
     },
     {
       slug: "cosmetic-ingredient-ranker",
