@@ -63,7 +63,7 @@ window.SITE = {
       { src: "", caption: "Bouldering", size: "tall" },
       { src: "", caption: "At the bench", size: "" },
       { src: "", caption: "Calgary, co-op term", size: "" },
-      { src: "", caption: "Swift Current fieldwork", size: "wide" },
+      { src: "swift-current-fieldwork.jpg", caption: "Swift Current fieldwork", size: "tall" },
       { src: "murc-poster.jpg", caption: "MURC 2026 poster", size: "wide" },
       { src: "", caption: "Friends", size: "" },
       { src: "", caption: "Camping", size: "" },
