@@ -236,15 +236,30 @@ window.SITE = {
       slug: "angina-classifier",
       name: "Exercise-Induced Angina Classifier",
       role: "DSCI 100 group project",
-      text: "A k-nearest-neighbours model that predicts exercise-induced angina from standardized age and maximum heart rate.",
-      tags: ["R", "Jupyter", "Classification"],
+      text: "A k-nearest-neighbours model that predicts exercise-induced angina from age and maximum heart rate, with 77% accuracy on held-out patients.",
+      tags: ["R", "tidymodels", "Classification"],
       links: [
         { label: "View on GitHub", href: "https://github.com/Jpark4337/dsci-100-group-project" },
       ],
-      shots: [],
-      why: [],
-      about: [],
-      highlights: [],
+      shots: [
+        { src: "correlation.png", caption: "Correlation matrix used to pick the two predictors." },
+        { src: "scatter.png", caption: "Age vs maximum heart rate, coloured by diagnosis." },
+        { src: "k-accuracy.png", caption: "10-fold cross-validation: accuracy for each k. Best at k = 25.", wide: true },
+      ],
+      whyLabel: "The question",
+      why: [
+        "Exercise-induced angina is chest pain that only shows up when the heart is working hard. We asked: can you predict whether someone will experience it from just two easy measurements, their age and their maximum heart rate?",
+      ],
+      about: [
+        "A three-person group project for UBC's DSCI 100, using 297 patient records from the UCI Cleveland Heart Disease dataset. We used a correlation matrix and pair plots to choose age and maximum heart rate as predictors, standardized both so neither dominated the distance calculation, and split the data 75/25 into training and test sets.",
+        "We tuned the number of neighbours with 10-fold cross-validation, settled on k = 25, and evaluated the final model on the untouched test set. The two classes overlap a lot, so 77% is about what the data allows. The next step would be adding stronger predictors.",
+      ],
+      highlights: [
+        "Built a k-nearest-neighbours classifier in R with tidymodels.",
+        "Picked predictors with a correlation matrix: age and maximum heart rate.",
+        "Tuned k with 10-fold cross-validation (best k = 25).",
+        "77.3% accuracy on the held-out test set. Flagged false negatives (18 of 76 predictions) as the costliest error in a medical setting.",
+      ],
     },
   ],
 

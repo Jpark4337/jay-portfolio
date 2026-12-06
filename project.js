@@ -59,14 +59,14 @@
     ${shots.length ? `
       <section class="pj-shots" aria-label="Screenshots">
         ${shots.map((s, k) => `
-          <figure>
+          <figure${s.wide ? ' class="wide"' : ""}>
             <button type="button" data-k="${k}" aria-label="Enlarge: ${esc(s.caption || p.name)}">
               <img src="${dir}${esc(s.src)}" alt="${esc(s.caption || p.name)}" loading="lazy" />
             </button>
             ${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ""}
           </figure>`).join("")}
       </section>` : ""}
-    ${block("Why I built it", paras(p.why))}
+    ${block(p.whyLabel || "Why I built it", paras(p.why))}
     ${block("About", paras(p.about))}
     ${block("Highlights", p.highlights && p.highlights.length ? `<ul class="pj-list">${p.highlights.map((h) => `<li>${h}</li>`).join("")}</ul>` : "")}
     ${list.length > 1 ? `
