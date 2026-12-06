@@ -122,10 +122,10 @@
   const projects = `
     <div class="projects">
       ${(S.projects || []).map((p) => `
-        <a class="card ${p.featured ? "card-featured" : ""}" ${p.href ? `href="${esc(p.href)}"${ext(p.href)}` : ""}>
+        <a class="card ${p.featured ? "card-featured" : ""}" ${p.slug ? `href="/projects/${esc(p.slug)}"` : ""}>
           <div class="card-head">
             <h3>${esc(p.name)}</h3>
-            ${p.href ? `<span class="arrow" aria-hidden="true">↗</span>` : ""}
+            ${p.slug ? `<span class="arrow" aria-hidden="true">→</span>` : ""}
           </div>
           <p class="org">${esc(p.role)}</p>
           <p class="text">${p.text}</p>

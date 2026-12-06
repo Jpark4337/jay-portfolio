@@ -187,28 +187,54 @@ window.SITE = {
   ],
 
   // ── Projects ───────────────────────────────────────────────
+  // Each project gets its own page at /projects/<slug>.
+  //   links:      buttons at the top (website, GitHub…)
+  //   shots:      screenshots in images/projects/<slug>/, e.g. { src: "feed.png", caption: "…" }
+  //   why/about:  paragraphs. highlights: bullet points. Leave any of them empty to hide that part.
   projects: [
     {
+      slug: "k2",
       name: "K2 Bouldering",
       role: "Builder",
-      href: "https://github.com/maplesyrup-0606/K2",
       text: "A climbing log for boulderers: track sessions, sends and projects, see your progress, and plan sessions with friends. I handle project management, marketing and launch communications. Launched August 2026.",
       tags: ["Product", "Marketing", "PWA"],
       featured: true,
+      links: [
+        { label: "k2bouldering.com", href: "https://k2bouldering.com" },
+        { label: "View on GitHub", href: "https://github.com/maplesyrup-0606/K2" },
+      ],
+      shots: [],
+      why: [],
+      about: [],
+      highlights: [],
     },
     {
+      slug: "cosmetic-ingredient-ranker",
       name: "Cosmetic Ingredient Ranker",
       role: "Solo project",
-      href: "https://github.com/Jpark4337/Think_Dirty_Cosmetic_Ingredeint_Ranker",
       text: "Enter a cosmetic product and get an ingredient overview, plain-language explanations and a safety rating built from PubChem toxicity data.",
       tags: ["Python", "SQLite", "Streamlit"],
+      links: [
+        { label: "View on GitHub", href: "https://github.com/Jpark4337/Think_Dirty_Cosmetic_Ingredeint_Ranker" },
+      ],
+      shots: [],
+      why: [],
+      about: [],
+      highlights: [],
     },
     {
+      slug: "angina-classifier",
       name: "Exercise-Induced Angina Classifier",
       role: "DSCI 100 group project",
-      href: "https://github.com/Jpark4337/dsci-100-group-project",
       text: "A k-nearest-neighbours model that predicts exercise-induced angina from standardized age and maximum heart rate.",
       tags: ["R", "Jupyter", "Classification"],
+      links: [
+        { label: "View on GitHub", href: "https://github.com/Jpark4337/dsci-100-group-project" },
+      ],
+      shots: [],
+      why: [],
+      about: [],
+      highlights: [],
     },
   ],
 
