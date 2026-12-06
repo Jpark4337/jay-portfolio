@@ -60,7 +60,7 @@ window.SITE = {
     intro: "When I'm not in the lab I'm usually on a bouldering wall, or out somewhere with a camera.",
     // size: "wide" | "tall" | "" (normal). Mix them for a collage feel.
     photos: [
-      { src: "", caption: "Bouldering", size: "tall" },
+      { src: "bouldering.jpg", caption: "Bouldering", size: "tall" },
       { src: "swift-current-fieldwork.jpg", caption: "Swift Current fieldwork", size: "tall" },
       { src: "hiking.jpg", caption: "Hiking", size: "tall" },
       { src: "murc-poster.jpg", caption: "MURC 2026 poster", size: "wide" },
