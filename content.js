@@ -201,6 +201,7 @@ window.SITE = {
       featured: true,
       links: [
         { label: "k2bouldering.com", href: "https://k2bouldering.com" },
+        { label: "Instagram", href: "https://www.instagram.com/k2bouldering/" },
         { label: "View on GitHub", href: "https://github.com/maplesyrup-0606/K2" },
       ],
       shots: [
