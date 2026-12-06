@@ -222,15 +222,27 @@ window.SITE = {
       slug: "cosmetic-ingredient-ranker",
       name: "Cosmetic Ingredient Ranker",
       role: "Solo project",
-      text: "Enter a cosmetic product and get an ingredient overview, plain-language explanations and a safety rating built from PubChem toxicity data.",
-      tags: ["Python", "SQLite", "Streamlit"],
+      text: "A tool that scores how safe a cosmetic product is from its ingredient list, so anyone can check a product before they buy it. Ran it on 1,472 skincare products.",
+      tags: ["Python", "SQLite", "Data"],
       links: [
         { label: "View on GitHub", href: "https://github.com/Jpark4337/Think_Dirty_Cosmetic_Ingredeint_Ranker" },
       ],
-      shots: [],
-      why: [],
-      about: [],
-      highlights: [],
+      shots: [
+        { src: "ranked-output.jpg", caption: "Output: every product with its ingredients and a safety rank (0 = safest).", wide: true },
+      ],
+      why: [
+        "Ingredient lists on skincare are long and hard to read, and most people have no way to tell whether a product contains something worth avoiding. I wanted to work with Think Dirty, an app that rates beauty products, on this problem. That collaboration didn't come together, so I built my own version to show how it could work.",
+      ],
+      about: [
+        "The tool reads products and their ingredient lists from a SQLite database built from a public Kaggle skincare dataset: moisturizers, cleansers, face masks, treatments, eye creams and sunscreens.",
+        "Each tracked ingredient has a hazard score informed by published toxicity information, from 0 for water up to 7 for a known carcinogen like toluene. Irritants, possible neurotoxins and hormone disruptors such as parabens fall in between. A product takes the score of its riskiest ingredient, capped at 8, so a single concerning ingredient is never averaged away. The ranks are written back to the database and exported as a CSV anyone can browse.",
+      ],
+      highlights: [
+        "Scored 1,472 skincare products across 6 categories from their ingredient lists.",
+        "Built the pipeline in Python and SQLite: read products, split ingredient lists, score, write ranks back.",
+        "Used worst-ingredient scoring, so one concerning ingredient can't hide behind many harmless ones.",
+        "Designed so the ingredient table can grow: add an ingredient and its score, and every product is re-ranked.",
+      ],
     },
     {
       slug: "angina-classifier",
