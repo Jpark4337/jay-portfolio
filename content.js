@@ -203,7 +203,11 @@ window.SITE = {
         { label: "k2bouldering.com", href: "https://k2bouldering.com" },
         { label: "View on GitHub", href: "https://github.com/maplesyrup-0606/K2" },
       ],
-      shots: [],
+      shots: [
+        { src: "feed.jpg", caption: "The feed: each card is one climber's day at the gym." },
+        { src: "profile.jpg", caption: "A profile: one tile per session." },
+        { src: "progress.jpg", caption: "Progress: totals and sends by grade." },
+      ],
       why: [],
       about: [],
       highlights: [
