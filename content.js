@@ -231,7 +231,7 @@ window.SITE = {
         { src: "ranked-output.jpg", caption: "Output: every product with its ingredients and a safety rank (0 = safest).", wide: true },
       ],
       why: [
-        "Ingredient lists on skincare are long and hard to read, and most people have no way to tell whether a product contains something worth avoiding. I built this tool before joining Think Dirty, an app that rates beauty products, to explore how ingredient-level safety scoring could work. I later joined Think Dirty as a part-time cosmetic science and data science intern.",
+        "Ingredient lists on skincare are long and hard to read, and most people have no way to tell whether a product contains something worth avoiding. I built this tool before joining Think Dirty, an app that rates beauty products, to show their CEO that I could build the core of an ingredient-based rating tool on my own. I later joined Think Dirty as a part-time cosmetic science and data science intern.",
       ],
       about: [
         "The tool reads products and their ingredient lists from a SQLite database built from a public Kaggle skincare dataset: moisturizers, cleansers, face masks, treatments, eye creams and sunscreens.",
