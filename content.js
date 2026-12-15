@@ -25,7 +25,7 @@ window.SITE = {
 
   // Small "Now" list in the sidebar. Keep it to 2–4 lines.
   now: [
-    "Directed study, Dr. Li Lab (UBC)",
+    "Directed study, Dr. Li Lab",
     "Literature research, UBC Oceans & Fisheries",
     "Building K2 Bouldering",
   ],
@@ -45,14 +45,14 @@ window.SITE = {
   // ── About ──────────────────────────────────────────────────
   about: [
     "I'm a fourth-year Honours Biochemistry student at UBC, working where biochemistry, pharmaceutical science and data meet.",
-    "So far that's meant chasing misfolded prions in elk at the University of Calgary, testing p53 stabilizers against lymphoma, formulating drug-delivery gels and lipid nanoparticles, and helping build <a href=\"#projects\">K2</a>, a climbing app with real users.",
+    "So far that's meant chasing misfolded prions in elk at the University of Calgary, studying p53 stabilizers in lymphoma, formulating drug-delivery gels and lipid nanoparticles, and helping build <a href=\"#projects\">K2</a>, a climbing app with real users.",
   ],
 
   // Shown under About as small grouped chips.
   toolkit: [
     { group: "Wet lab", items: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE", "Hydrogel & LNP formulation", "Soil & GHG sampling"] },
     { group: "Analytical", items: ["NMR", "UPLC", "Mass spectrometry", "NanoDrop"] },
-    { group: "Data", items: ["Python", "R", "SQLite", "Jupyter", "Streamlit"] },
+    { group: "Data", items: ["Python", "R", "SQLite", "Jupyter"] },
   ],
 
   // ── Off the clock (photo gallery) ─────────────────────────
@@ -85,7 +85,7 @@ window.SITE = {
     {
       field: "science",
       when: "Sep 2026 – Present",
-      question: "How can a formulation get a drug safely to its target?",
+      question: "How can we deliver drugs more effectively?",
       title: "Directed Study, Dr. Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
       text: "Back in the pharmaceutical sciences labs for my final year, continuing formulation and delivery work.",
@@ -117,7 +117,7 @@ window.SITE = {
       title: "Undergraduate Researcher, Gilch Prion Lab",
       org: "University of Calgary",
       detail: "Co-op",
-      text: "Detected and characterized chronic wasting disease (CWD) prions in elk samples to help evaluate a vaccine candidate.",
+      text: "Detected and characterized chronic wasting disease (CWD) prions in elk samples to help evaluate vaccine efficacy.",
       tags: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE"],
     },
     {
@@ -136,16 +136,16 @@ window.SITE = {
       title: "Research Assistant",
       org: "Agriculture and Agri-Food Canada",
       detail: "Co-op · Swift Current, SK",
-      text: "Collected soil and greenhouse-gas samples to evaluate fertilizer efficiency, and ran a systematic literature analysis on soil, climate and agriculture.",
+      text: "Collected soil and greenhouse-gas samples to evaluate fertilizer efficiency, and ran a systematic literature review on how soil and climate affect fertilizer efficiency.",
       tags: ["Soil sampling", "GHG sampling"],
     },
     {
       field: "science",
       when: "Jul 2025 – Sep 2025",
-      question: "Can a gel or a nanoparticle carry a drug where it needs to go?",
+      question: "How do we get a drug where it needs to go?",
       title: "Undergraduate Research Assistant, Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
-      text: "Formulated thermo-sensitive gels and microbeads for cell-therapy and oral delivery, plus lipid nanoparticles for cancer therapy. Characterized them by NanoDrop, NMR, UPLC and mass spectrometry.",
+      text: "Formulated thermo-sensitive gels and microbeads for cell-therapy and oral delivery, plus lipid nanoparticles for cancer therapy. Characterized them using NanoDrop, NMR, UPLC and mass spectrometry.",
       tags: ["LNPs", "NMR", "UPLC", "Mass spec"],
     },
     {
@@ -172,7 +172,7 @@ window.SITE = {
       title: "Teaching Assistant",
       org: "UBC Okanagan",
       detail: "Part-time · Kelowna",
-      text: "Answered student questions and kept tutorials engaging and supportive.",
+      text: "Supported students in tutorials, answering questions and keeping sessions engaging.",
       tags: ["Teaching"],
     },
     {
@@ -181,7 +181,7 @@ window.SITE = {
       title: "International Student Orientation Leader",
       org: "Community Development Council Durham",
       detail: "Oshawa, ON",
-      text: "Guided international students through their cultural and social transition to Canada as part of the NOW Program.",
+      text: "Helped international students adjust socially and culturally to life in Canada through the NOW Program.",
       tags: ["Leadership", "Community"],
     },
   ],
@@ -287,5 +287,5 @@ window.SITE = {
     text: "Open to research positions, collaborations, or just a chat about science and climbing.",
   },
 
-  footer: "Set in DM Serif Display, DM Sans and DM Mono.",
+  footer: "Set in Playfair Display, Lora and IBM Plex Mono.",
 };
