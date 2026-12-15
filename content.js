@@ -85,7 +85,7 @@ window.SITE = {
     {
       field: "science",
       when: "Sep 2026 – Present",
-      question: "Formulation & drug delivery",
+      question: "How can a formulation get a drug safely to its target?",
       title: "Directed Study, Dr. Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
       text: "Back in the pharmaceutical sciences labs for my final year, continuing formulation and delivery work.",
@@ -142,7 +142,7 @@ window.SITE = {
     {
       field: "science",
       when: "Jul 2025 – Sep 2025",
-      question: "Better ways to carry a drug where it needs to go",
+      question: "Can a gel or a nanoparticle carry a drug where it needs to go?",
       title: "Undergraduate Research Assistant, Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
       text: "Formulated thermo-sensitive gels and microbeads for cell-therapy and oral delivery, plus lipid nanoparticles for cancer therapy. Characterized them by NanoDrop, NMR, UPLC and mass spectrometry.",
