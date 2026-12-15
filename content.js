@@ -84,16 +84,16 @@ window.SITE = {
   experience: [
     {
       field: "science",
-      when: "2026 – now",
+      when: "Sep 2026 – Present",
       question: "Formulation & drug delivery",
-      title: "Undergraduate Research Assistant",
+      title: "Directed Study, Dr. Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
       text: "Back in the pharmaceutical sciences labs for my final year, continuing formulation and delivery work.",
       tags: ["Formulation"],
     },
     {
       field: "science",
-      when: "2026 – now",
+      when: "Sep 2026 – Present",
       question: "What does the literature say about ecosystem models?",
       title: "Literature Database Research Assistant",
       org: "UBC Institute for the Oceans and Fisheries",
@@ -102,7 +102,7 @@ window.SITE = {
     },
     {
       field: "science",
-      when: "2026",
+      when: "Jan 2026 – Sep 2026",
       question: "Can we detect prion disease well enough to test a vaccine?",
       title: "Undergraduate Researcher, Gilch Prion Lab",
       org: "University of Calgary",
@@ -112,7 +112,7 @@ window.SITE = {
     },
     {
       field: "science",
-      when: "2026",
+      when: "Feb 2026 – Jun 2026",
       question: "Which ingredients are actually in that product?",
       title: "Cosmetic Science Research & Data Science Intern",
       org: "Think Dirty",
@@ -122,7 +122,7 @@ window.SITE = {
     },
     {
       field: "science",
-      when: "2025 – 26",
+      when: "Oct 2025 – Apr 2026",
       question: "Can restoring p53 slow an aggressive lymphoma?",
       title: "URO / REX Mentee Researcher",
       org: "UBC Undergraduate Research Opportunities",
@@ -131,7 +131,7 @@ window.SITE = {
     },
     {
       field: "science",
-      when: "2025",
+      when: "Sep 2025 – Dec 2025",
       question: "How do fertilizer and climate shape yield and emissions?",
       title: "Research Assistant",
       org: "Agriculture and Agri-Food Canada",
@@ -141,7 +141,7 @@ window.SITE = {
     },
     {
       field: "science",
-      when: "2025",
+      when: "Jul 2025 – Sep 2025",
       question: "Better ways to carry a drug where it needs to go",
       title: "Undergraduate Research Assistant, Li Lab",
       org: "UBC Faculty of Pharmaceutical Sciences",
@@ -150,7 +150,7 @@ window.SITE = {
     },
     {
       field: "marketing",
-      when: "2026 – now",
+      when: "Jul 2026 – Present",
       title: "Growth Team",
       org: "Intern Insider",
       detail: "Part-time · Hybrid",
@@ -159,7 +159,7 @@ window.SITE = {
     },
     {
       field: "marketing",
-      when: "2026 – now",
+      when: "May 2026 – Present",
       title: "Management & Marketing",
       org: "K2 Bouldering",
       detail: "Vancouver",
@@ -168,7 +168,7 @@ window.SITE = {
     },
     {
       field: "community",
-      when: "2022 – 23",
+      when: "Dec 2022 – Apr 2023",
       title: "Teaching Assistant",
       org: "UBC Okanagan",
       detail: "Part-time · Kelowna",
@@ -177,7 +177,7 @@ window.SITE = {
     },
     {
       field: "community",
-      when: "2021 – 22",
+      when: "Sep 2021 – Sep 2022",
       title: "International Student Orientation Leader",
       org: "Community Development Council Durham",
       detail: "Oshawa, ON",

@@ -87,7 +87,7 @@
     <ol class="timeline">
       ${items.map((x) => `
         <li class="row"${x.field ? ` data-field="${esc(x.field)}"` : ""}>
-          <div class="when">${esc(x.when)}</div>
+          <div class="when">${esc(x.when).replace(" – ", " –<br/>")}</div>
           <div class="what">
             ${x.question ? `<p class="question">${esc(x.question)}</p>` : ""}
             <h3>${esc(x.title)}</h3>
