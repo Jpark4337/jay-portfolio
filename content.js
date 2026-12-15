@@ -25,7 +25,7 @@ window.SITE = {
 
   // Small "Now" list in the sidebar. Keep it to 2–4 lines.
   now: [
-    "Research assistant, UBC Pharmaceutical Sciences",
+    "Directed study, Dr. Li Lab (UBC)",
     "Literature research, UBC Oceans & Fisheries",
     "Building K2 Bouldering",
   ],
@@ -102,16 +102,6 @@ window.SITE = {
     },
     {
       field: "science",
-      when: "Jan 2026 – Sep 2026",
-      question: "Can we detect prion disease well enough to test a vaccine?",
-      title: "Undergraduate Researcher, Gilch Prion Lab",
-      org: "University of Calgary",
-      detail: "Co-op",
-      text: "Characterized and detected chronic wasting prions from elk to evaluate vaccine efficacy.",
-      tags: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE"],
-    },
-    {
-      field: "science",
       when: "Feb 2026 – Jun 2026",
       question: "Which ingredients are actually in that product?",
       title: "Cosmetic Science Research & Data Science Intern",
@@ -122,11 +112,21 @@ window.SITE = {
     },
     {
       field: "science",
+      when: "Jan 2026 – Sep 2026",
+      question: "Can we detect prion disease well enough to test a vaccine?",
+      title: "Undergraduate Researcher, Gilch Prion Lab",
+      org: "University of Calgary",
+      detail: "Co-op",
+      text: "Detected and characterized chronic wasting disease (CWD) prions in elk samples to help evaluate a vaccine candidate.",
+      tags: ["RT-QuIC", "PMCA", "Western blot", "SDS-PAGE"],
+    },
+    {
+      field: "science",
       when: "Oct 2025 – Apr 2026",
       question: "Can restoring p53 slow an aggressive lymphoma?",
       title: "URO / REX Mentee Researcher",
       org: "UBC Undergraduate Research Opportunities",
-      text: "Studied how pharmacological p53 stabilizers (MDM2 inhibition) reduce proliferation in MCD-subtype diffuse large B-cell lymphoma. Presented the poster at MURC 2026.",
+      text: "Studied how pharmacological p53 stabilizers (MDM2 inhibition) reduce proliferation in MCD-subtype diffuse large B-cell lymphoma. Presented a poster at MURC 2026.",
       tags: ["Literature review", "Poster · MURC 2026"],
     },
     {
@@ -181,7 +181,7 @@ window.SITE = {
       title: "International Student Orientation Leader",
       org: "Community Development Council Durham",
       detail: "Oshawa, ON",
-      text: "Guided international students through their cultural and social transition to Canada in the NOW Program.",
+      text: "Guided international students through their cultural and social transition to Canada as part of the NOW Program.",
       tags: ["Leadership", "Community"],
     },
   ],
@@ -287,5 +287,5 @@ window.SITE = {
     text: "Open to research positions, collaborations, or just a chat about science and climbing.",
   },
 
-  footer: "Set in Instrument Serif, EB Garamond and IBM Plex Mono.",
+  footer: "Set in DM Serif Display, DM Sans and DM Mono.",
 };
