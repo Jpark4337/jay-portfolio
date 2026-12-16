@@ -83,6 +83,14 @@
       </div>`
     : "";
 
+  // Small company logo (LinkedIn-style). Falls back to initials if no image.
+  const logo = (x) => {
+    const initials = (x.org || "").split(/\s+/).filter((w) => /^[A-Z]/.test(w)).slice(0, 2).map((w) => w[0]).join("");
+    return x.logo
+      ? `<span class="logo${x.logoFill ? " logo-fill" : ""}"><img src="images/logos/${esc(x.logo)}" alt="" loading="lazy" /></span>`
+      : `<span class="logo logo-text" aria-hidden="true">${esc(initials)}</span>`;
+  };
+
   const timeline = (items, kind) => `
     <ol class="timeline">
       ${items.map((x) => `
@@ -90,8 +98,13 @@
           <div class="when">${esc(x.when).replace(" – ", " –<br/>")}</div>
           <div class="what">
             ${x.question ? `<p class="question">${esc(x.question)}</p>` : ""}
-            <h3>${esc(x.title)}</h3>
-            <p class="org">${esc(x.org)}${x.detail ? ` <span class="detail">· ${esc(x.detail)}</span>` : ""}</p>
+            <div class="job">
+              ${kind === "experience" ? logo(x) : ""}
+              <div>
+                <h3>${esc(x.title)}</h3>
+                <p class="org">${esc(x.org)}${x.detail ? ` <span class="detail">· ${esc(x.detail)}</span>` : ""}</p>
+              </div>
+            </div>
             ${x.text ? `<p class="text">${x.text}</p>` : ""}
             ${tags(x.tags)}
           </div>

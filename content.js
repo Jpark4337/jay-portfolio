@@ -80,6 +80,8 @@ window.SITE = {
   ],
 
   // Every job, newest first. `field` decides which switch shows it.
+  // `logo`: a file in images/logos/ (square works best). Without one, initials are shown.
+  // `logoFill: true` lets a logo with its own background fill the whole square.
   // Science jobs can have a `question`: the green italic line on top.
   experience: [
     {
@@ -162,6 +164,8 @@ window.SITE = {
       when: "May 2026 – Present",
       title: "Management & Marketing",
       org: "K2 Bouldering",
+      logo: "k2.png",
+      logoFill: true,
       detail: "Vancouver",
       text: "Project management, marketing and communications for K2, from beta sign-ups through the August 2026 launch. Grew it from a few friends to 100+ climbers and set up a collaboration with UBC's BirdCoop gym.",
       tags: ["Project management", "Launch comms", "Gym partnerships"],

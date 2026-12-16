@@ -505,3 +505,22 @@ img { display: block; max-width: 100%; }
   .blurb { font-size: 15.5px; }
   .note, .switch-note, .now ul { font-size: 15px; }
 }
+
+/* ── Company logos in experience (LinkedIn-style) ───── */
+.job { display: flex; align-items: center; gap: 14px; }
+.job h3 { margin: 0; }
+.job .org { margin: 4px 0 0; }
+.what .job + .text, .what .job + .tags { margin-top: 12px; }
+.logo {
+  flex: none; width: 48px; height: 48px; border-radius: 10px;
+  background: #fff; border: 1px solid var(--rule);
+  display: grid; place-items: center; overflow: hidden;
+}
+.logo img { width: 100%; height: 100%; object-fit: contain; padding: 5px; }
+.logo-text {
+  background: var(--accent-soft); color: var(--accent); border-color: transparent;
+  font-family: var(--f-mono); font-size: 13px; font-weight: 500; letter-spacing: .02em;
+}
+@media (max-width: 600px) { .logo { width: 40px; height: 40px; border-radius: 8px; } }
+.logo-fill img { padding: 0; object-fit: cover; }
+.logo-fill { border-color: transparent; }
