@@ -95,16 +95,11 @@
     <ol class="timeline">
       ${items.map((x) => `
         <li class="row"${x.field ? ` data-field="${esc(x.field)}"` : ""}>
-          <div class="when">${esc(x.when).replace(" – ", " –<br/>")}</div>
+          <div class="when"><span class="dates">${esc(x.when).replace(" – ", " – <br/>")}</span>${kind === "experience" ? logo(x) : ""}</div>
           <div class="what">
             ${x.question ? `<p class="question">${esc(x.question)}</p>` : ""}
-            <div class="job">
-              ${kind === "experience" ? logo(x) : ""}
-              <div>
-                <h3>${esc(x.title)}</h3>
-                <p class="org">${esc(x.org)}${x.detail ? ` <span class="detail">· ${esc(x.detail)}</span>` : ""}</p>
-              </div>
-            </div>
+            <h3>${esc(x.title)}</h3>
+            <p class="org">${esc(x.org)}${x.detail ? ` <span class="detail">· ${esc(x.detail)}</span>` : ""}</p>
             ${x.text ? `<p class="text">${x.text}</p>` : ""}
             ${tags(x.tags)}
           </div>
