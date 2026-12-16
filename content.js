@@ -144,7 +144,7 @@ window.SITE = {
       question: "How do fertilizer and climate shape yield and emissions?",
       title: "Research Assistant",
       org: "Agriculture and Agri-Food Canada",
-      logo: "aafc.png",
+      logo: "canada.png",
       detail: "Co-op · Swift Current, SK",
       text: "Collected soil and greenhouse-gas samples to evaluate fertilizer efficiency, and ran a systematic literature review on how soil and climate affect fertilizer efficiency.",
       tags: ["Soil sampling", "GHG sampling"],
