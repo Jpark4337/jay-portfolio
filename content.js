@@ -135,7 +135,7 @@ window.SITE = {
       question: "Can restoring p53 slow an aggressive lymphoma?",
       title: "URO / REX Mentee Researcher",
       org: "UBC Undergraduate Research Opportunities",
-      logo: "ubc.png",
+      logo: "uro.png",
       logoFill: true,
       text: "Studied how pharmacological p53 stabilizers (MDM2 inhibition) reduce proliferation in MCD-subtype diffuse large B-cell lymphoma. Presented a poster at MURC 2026.",
       tags: ["Literature review", "Poster · MURC 2026"],
