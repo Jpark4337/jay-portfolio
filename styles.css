@@ -366,8 +366,8 @@ img { display: block; max-width: 100%; }
   .hero h1 { margin-bottom: 64px; }
 }
 @media (max-width: 600px) {
-  body { font-size: 18px; }
-  .name { font-size: 40px; }
+  body { font-size: 15.5px; }
+  .name { font-size: 31px; }
   .row, .edu li { grid-template-columns: 1fr; gap: 6px; }
   .when { padding-top: 0; }
   .projects { grid-template-columns: 1fr; }
@@ -489,4 +489,19 @@ img { display: block; max-width: 100%; }
   .pj-lead { font-size: 20px; }
   .pj-next { grid-template-columns: 1fr; }
   .pj-next a:last-child { text-align: left; }
+}
+
+/* ── Phone text sizes (smaller than desktop) ─────────── */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 28px; }
+  .what h3, .card h3 { font-size: 18px; }
+  .question { font-size: 19px; }
+  .card-featured h3 { font-size: 25px; }
+  .edu strong { font-size: 17px; }
+  .contact-heading { font-size: 30px; }
+  .email { font-size: 20px; }
+  .pj-title { font-size: 32px; }
+  .pj-lead { font-size: 16.5px; }
+  .blurb { font-size: 15.5px; }
+  .note, .switch-note, .now ul { font-size: 15px; }
 }
